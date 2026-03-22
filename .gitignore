@@ -1,0 +1,21 @@
+# Node.js (React/Turbo)
+node_modules/
+dist/
+.turbo/
+
+# Python (FastAPI/AI)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.poetry/
+.pytest_cache/
+
+# Environment & Secrets (KEAMANAN)
+.env
+.env.*
+!.env.example
+
+# App Specific
+instances/*
+!instances/.gitkeep
